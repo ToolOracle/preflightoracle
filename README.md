@@ -1,5 +1,7 @@
 # Decision Preflight
 
+> **Status (2026-12-10):** x402 v1 pay-per-call on `/x402/preflight/mcp/` is retired and nothing below is sold. `decision_preflight`, `policy_gate`, `verify_claim`, `provenance_trace` and `freshness_guard` are on hold (they answer `tool_unavailable`). ToolOracle's paid endpoints (x402-v2, USDC on Base) are listed at https://tooloracle.io/.well-known/x402
+
 **Pay before you act wrong.**
 
 One call. One verdict. The paid gate between "agent wants to act" and "agent acts."
@@ -23,7 +25,7 @@ USDT + EU + recommend → **STOP** (MiCA not authorized, policy-blocked)
 
 ## Tools
 
-| Tool | Units | Price | What it does |
+| Tool | Units (retired v1) | Price (retired v1, not sold) | What it does |
 |------|-------|-------|-------------|
 | `decision_preflight` | 10 | $0.10 | The hero tool — 5 parallel checks, one verdict |
 | `policy_gate` | 8 | $0.08 | Check against specific policy (MiCA, AML, institutional) |
@@ -68,7 +70,7 @@ red_flags:
   - Absolute/unrealistic language detected ("guaranteed", "risk-free")
 ```
 
-## x402 Pay-per-call
+## x402 Pay-per-call (retired v1, not sold)
 
 No account. No API key. USDC on Base.
 
@@ -121,7 +123,7 @@ curl -X POST https://mcp.feedoracle.io/preflight/mcp/ \
 
 ## Part of ToolOracle
 
-Decision Preflight is part of [ToolOracle](https://tooloracle.io) — 50+ MCP servers, 530+ tools, x402 pay-per-call.
+Decision Preflight is part of [ToolOracle](https://tooloracle.io).
 
 Powered by [FeedOracle](https://feedoracle.io) compliance evidence infrastructure.
 
